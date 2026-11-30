@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweeTreats Homebake</title>
+  <!--AUTO THEME SWITCH DEPENDE SA LAST SAVED THEME MO-->
+  <script>
+    try{
+      var t=localStorage.getItem("theme")||"light";
+      document.documentElement.dataset.theme=t;
+    }catch(e){}
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header 'to basta (HOME, MENU, ABOUT, CONTACT)-->
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SweeTreats home">
+      <img class="brand-outline" src="assets/sweetreats-logo-outline.svg" alt="">
+      <img class="brand-mark" src="assets/sweetreats-logo-mark.svg" alt="">
+      <span>SweeTreats</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg class="icon-burger" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#menu" data-route="menu">Menu</a>
+      <a href="#about" data-route="about">About Us</a>
+      <a href="#contact" data-route="contact">Contact</a>
+      <button class="nav-theme" type="button" data-theme-toggle aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <span class="nav-theme-label">Dark mode</span>
+      </button>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </header>
+
+  <!-- MGA KUNG ANO ANONG PAGE BASTA->
+  <main>
+    <!-- HOME PAGE -->
+    <section id="home" class="page active-page" aria-labelledby="home-title">
+      <div class="home-hero">
+        <div class="hero-copy">
+          <p class="eyebrow dark">Freshly baked daily</p>
+          <h1 id="home-title">A Little <em>Sweetness</em> in<br>Every Bite.</h1>
+          <p>Discover freshly baked cookies, rich brownies, and delightful treats made with love. Every bite brings a little happiness to your day.</p>
+          <div class="button-row"><a class="button solid pill" href="#menu">View Menu <span>→</span></a><a class="button outline pill" href="#about">Learn More</a></div>
+        </div>
+        <div class="hero-product"><img src="assets/cookies-and-brownies-hero.png" alt="A plate piled with fresh chocolate cookies and brownies"></div>
+        <img class="cookie-decoration decoration-one" src="assets/cookie-decoration.svg" alt="">
+        <img class="cookie-decoration decoration-two" src="assets/cookie-decoration.svg" alt="">
+      </div>
+
+      <!-- Featured products -->
+      <section class="featured">
+        <div class="section-title"><span></span><img src="assets/cupcake-heading-icon.svg" alt=""><span></span><h2>Featured Products</h2><p class="eyebrow">Popular picks</p></div>
+        <div class="featured-grid">
+          <article><img src="assets/cheesy-ensaymada.png" alt="Cheesy ensaymada"><div><h3>Cheesy Ensaymada</h3><p>Soft, buttery brioche rolls with creamy spread and grated cheese.</p><button data-product="cheesy-ensaymada">View Details</button></div></article>
+          <article><img src="assets/custom-birthday-cake.png" alt="Custom birthday cake"><div><h3>Custom Birthday Cake</h3><p>Freshly baked and customized to your preferred theme, flavor, and style.</p><button data-product="custom-birthday-cake">View Details</button></div></article>
+          <article><img src="assets/red-velvet-cookie.png" alt="Red velvet cookie"><div><h3>Red Velvet Cookie</h3><p>Soft, chewy red velvet cookies with a rich cocoa flavor, and sweet flavor.</p><button data-product="red-velvet-cookie">View Details</button></div></article>
+          <article><img src="assets/chocolate-brownies.png" alt="Chocolate brownies"><div><h3>Chocolate Brownies</h3><p>Fudgy baked chocolate brownies with a rich chocolate flavor.</p><button data-product="chocolate-brownies">View Details</button></div></article>
+        </div>
+        <a class="button outline" href="#menu">View Full Menu</a>
+      </section>
+
+      <!-- Menu category previews -->
+      <section class="category-section">
+        <div class="category-copy">
+          <h2>Explore the</h2>
+          <strong>Menu</strong>
+          <p>Preview each section of our in-store menu before viewing the full daily selection.</p>
+          <a class="button solid" href="#menu">View Full Menu</a>
+        </div>
+        <div class="category-grid">
+          <a href="#menu" data-filter-link="cookies"><picture><source media="(max-width:600px)" srcset="assets/cookies-category-mobile.png"><source media="(max-width:900px)" srcset="assets/cookies-category-tablet.png"><img src="assets/cookies-category.png" alt="Cookies"></picture><span>Cookies</span></a>
+          <a href="#menu" data-filter-link="bread"><picture><source media="(max-width:600px)" srcset="assets/bread-category-mobile.png"><source media="(max-width:900px)" srcset="assets/bread-category-tablet.png"><img src="assets/bread-category.png" alt="Bread"></picture><span>Bread</span></a>
+          <a href="#menu" data-filter-link="pastries"><picture><source media="(max-width:600px)" srcset="assets/pastries-category-mobile.png"><source media="(max-width:900px)" srcset="assets/pastries-category-tablet.png"><img src="assets/pastries-category.png" alt="Pastries"></picture><span>Pastries</span></a>
+          <a href="#menu" data-filter-link="cake"><picture><source media="(max-width:600px)" srcset="assets/cake-category-mobile.png"><source media="(max-width:900px)" srcset="assets/cake-category-tablet.png"><img src="assets/cake-category.png" alt="Cake"></picture><span>Cake</span></a>
+        </div>
+      </section>
+
+      <!-- About the bakery (MAY VIDEO)-->
+      <section class="story-teaser">
+        <div class="story-media">
+          <video autoplay muted loop playsinline aria-label="A look inside SweeTreats bakery">
+            <source src="assets/MAINVID.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div><p class="eyebrow">Our story</p><h2>About the Bakery</h2><p>Sweetreats started as my hobby, baking pastries at home and sharing them with people around me, until I began selling them per piece at school and eventually taking orders from friends and friends of friends. Today, Sweetreats has grown with its own baking equipment, but our passion remains the same: <strong>fresh pastries made with quality ingredients and lots of love.</strong></p><a class="button outline" href="#about">Learn More</a></div>
+      </section>
+      <!-- Customer reviews (FROM TIKTOK/FB COMMENTS) -->
+      <section class="reviews">
+        <p class="eyebrow">Kind words</p><h2><em>Customer Reviews</em></h2>
+        <div class="review-grid">
+          <blockquote><span class="stars">★ ★ ★ ★ ★</span>“On time mag deliver at well made ang custom birthday cake ng anak ko”<cite>Geanne Carla</cite></blockquote>
+          <blockquote><span class="stars">★ ★ ★ ★ ★</span>“Ordered in bulk, it was made in time. Will surely order again.”<br><cite>Camille Santos</cite></blockquote>
+          <blockquote><span class="stars">★ ★ ★ ★ ★</span>“Masarap yung cookies pwede rin i-custom at lagyan ng filings.”<cite>Danillo Cuarez Jr.</cite></blockquote>
+        </div>
+      </section>
+      <!-- Visit the bakery -->
+      <section class="visit">
+        <div><p class="eyebrow">Find us locally</p><h2>Visit the <em>Bakery</em></h2><p>See where to find SweeTreats, review store hours, and learn what is baked each day.</p><a class="button outline" href="#contact">Plan Your Visit</a></div>
+      </section>
+    </section>
+
+    <!-- MENU PAGE -->
+    <section id="menu" class="page" aria-labelledby="menu-title">
+      <div class="inner-hero menu-hero"><p class="eyebrow">Small daily menu</p><h1 id="menu-title">What We Bake</h1><p>Explore a limited selection of breads, cakes, cookies, and pastries.<br>Ordering is available at the bakery counter only.</p></div>
+      <div class="menu-content">
+        <div class="menu-notice"><div><p class="eyebrow">Ordering only</p><h2>Bakery Menu</h2></div><strong>Browse the menu by category,<br>all orders are placed at the bakery counter.</strong></div>
+        <div class="filters" role="group" aria-label="Filter menu">
+          <button class="active" data-filter="featured">Featured</button><button data-filter="bread">Bread</button><button data-filter="cake">Cake</button><button data-filter="cookies">Cookies</button><button data-filter="pastries">Pastries</button>
+        </div>
+        <div id="product-groups"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT PAGE -->
+    <section id="about" class="page" aria-labelledby="about-title">
+      <div class="inner-hero about-hero"><p class="eyebrow">Who we are</p><h1 id="about-title">About SweeTreats</h1><p>Thank you for supporting me from the start. I'm happy to bake for you.</p></div>
+      <div class="about-content">
+        <div class="about-logo"><img src="assets/sweetreats-homebake-logo.png" alt="SweeTreats Homebake"></div>
+        <section class="about-story"><p class="eyebrow">Since 2025</p><h2>Our Bakery Story</h2><p>Sweetreats started as my hobby lang talaga. I just loved baking pastries at home and sharing them with people around me. <br class="desk-br">Masaya lang ako pag may nakakatikim. Then I started selling per piece sa school. A few classmates bought, then more tried it. <br class="desk-br">Hindi ko inexpect na magtutuloy-tuloy pala. After I graduated college, I started taking orders from friends, then friends of friends. <br class="desk-br">One order led to another, hanggang sa lumaki na siya. Now, Sweetreats has its own proper equipment for baking. <br class="desk-br">But same pa rin naman fresh pastries, made with quality ingredients and lots of love.</p></section>
+        <section class="mission-values">
+          <div class="mission-copy"><p class="eyebrow">What guides us</p><h2>Mission &amp; Values</h2><p>Our mission is to bring joy to every customer through freshly baked goods made with quality ingredients, care, and passion. We strive to make every order a delightful experience while sharing the warmth of homemade treats with our community.</p></div>
+          <div class="values"><article><span>The</span><h3>Quality</h3><p>Consistently delivering fresh, high-quality products.</p></article><article><span>The</span><h3>Community</h3><p>Supporting local growers and bringing people together.</p></article><article><span>The</span><h3>Freshness</h3><p>Providing fresh, wholesome ingredients every day.</p></article><article><span>The</span><h3>Care</h3><p>Treating every customer with kindness and attention.</p></article></div>
+        </section>
+        <section class="baking-process"><div class="process-media"><video autoplay muted loop playsinline aria-label="The SweeTreats baking process"><source src="assets/ABOUTVID.mp4" type="video/mp4"></video></div><div><p class="eyebrow">How it’s made</p><h2>Our Baking Process</h2><p>When it comes to baking, we use quality ingredients for every product we offer. <br class="desk-br">Each product have their shelf time which helps to maintain its freshness. <br class="desk-br">Also each product is baked with love and fashion; maintaining its quality, texture, <br class="desk-br">and taste. To serve customers a quality, tasty, and delicious SweeTreats.</p><a class="button solid" href="#menu">View Menu</a></div></section>
+      </div>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section id="contact" class="page" aria-labelledby="contact-title">
+      <div class="inner-hero contact-hero"><p class="eyebrow">Get in touch</p><h1 id="contact-title">Contact Us</h1><p>Visit or call SweeTreats using the information below.</p></div>
+      <div class="contact-content">
+        <section class="contact-card"><h2>Contact Information</h2><div><h3>Visit Us</h3><p>Stone Gate, Brgy. Domoit, Lucena, Philippines, 4301</p></div><div><h3>Call or Facebook Page</h3><p><strong>GLOBE:</strong> 0915 721 4730<br><strong>LINK:</strong> <a href="https://www.facebook.com/profile.php?id=61573058321501" target="_blank" rel="noreferrer">https://www.facebook.com/profile.php?id=61573058321501</a></p></div><div><h3>Opening Hours</h3><p><strong>Monday–Saturday:</strong> 9:00AM–6:00PM</p></div><a class="map-frame" href="https://www.google.com/maps/search/?api=1&amp;query=Stone+Gate%2C+Brgy.+Domoit%2C+Lucena%2C+Philippines" target="_blank" rel="noreferrer"><img src="assets/stone-gate-lucena-map.png" alt="Map showing Stone Gate in Lucena"></a></section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div><a class="footer-brand" href="#home">SweeTreats</a><p>Baked with love,<br>Served with smile.</p></div>
+    <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About Us</a><a href="#contact">Contact</a></div>
+    <div><h3>Contact</h3><p>Brgy. Domoit, Lucena.<br>Phone: 0915 721 4730</p></div>
+    <div><h3>Store Hours</h3><p>Mon–Sat: 9:00AM-6:00PM</p></div>
+    <small>© 2026 SweeTreats. All rights reserved.</small>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Product details modal -->
+  <div id="product-modal" class="modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <div class="modal-titlebar">Product Details</div>
+      <div class="modal-body">
+        <img id="modal-image" src="" alt="">
+        <div class="modal-copy"><p id="modal-category" class="eyebrow"></p><h2 id="modal-name"></h2><p class="availability">Baked fresh daily · Order in store only</p><p id="modal-description" class="description"></p><div class="detail"><h3>Ingredients</h3><p id="modal-ingredients"></p></div><div class="detail"><h3>Price</h3><strong id="modal-price"></strong></div><button id="modal-close" class="button solid" type="button">Close</button></div>
+      </div>
+    </div>
+  </div>
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
